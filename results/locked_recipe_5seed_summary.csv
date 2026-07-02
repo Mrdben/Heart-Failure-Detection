@@ -1,0 +1,6 @@
+seed,val_auc,test_auc,n_train,n_val,n_test,recipe
+7,0.9381656804733728,0.9688757396449704,1376,260,260,"[('hier_score', 1.0), ('sig_len6000', -0.15), ('sig_middle', 0.1), ('internvl_combo_logreg001', -0.15), ('hand_rbf_C0.3', 0.25)]"
+17,0.9265088757396452,0.9575147928994084,1376,260,260,"[('hier_score', 1.0), ('sig_len6000', -0.15), ('sig_middle', 0.1), ('internvl_combo_logreg001', -0.15), ('hand_rbf_C0.3', 0.25)]"
+21,0.9237278106508876,0.958698224852071,1376,260,260,"[('hier_score', 1.0), ('sig_len6000', -0.15), ('sig_middle', 0.1), ('internvl_combo_logreg001', -0.15), ('hand_rbf_C0.3', 0.25)]"
+42,0.9272781065088758,0.9410059171597632,1376,260,260,"[('hier_score', 1.0), ('sig_len6000', -0.15), ('sig_middle', 0.1), ('internvl_combo_logreg001', -0.15), ('hand_rbf_C0.3', 0.25)]"
+99,0.919585798816568,0.9150295857988164,1371,260,260,"[('hier_score', 1.0), ('sig_len6000', -0.15), ('sig_middle', 0.1), ('internvl_combo_logreg001', -0.15), ('hand_rbf_C0.3', 0.25)]"

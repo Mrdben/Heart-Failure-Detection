@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
+torch
+open_clip_torch
+transformers
+accelerate
+tqdm

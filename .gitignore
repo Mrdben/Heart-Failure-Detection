@@ -1,0 +1,30 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large/local research artifacts
+Data/
+Models/
+Output/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npz
+*.npy
+*.mat
+*.sqlite
+*.db
+
+# Generated media/features
+images/
+features/
+feature_banks/
+*.png
+*.jpg
+*.jpeg
